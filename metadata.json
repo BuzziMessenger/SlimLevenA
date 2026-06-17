@@ -1,0 +1,6 @@
+{
+  "name": "Slim Leven",
+  "description": "Een applicatie voor gezonder leven en welzijn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
